@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.6",
+	"EngineAssociation": "{3C421449-4D0B-72C1-017C-6A80B43A3D4B}",
 	"Category": "",
 	"Description": "",
 	"Modules": [
@@ -22,6 +22,10 @@
 			"Name": "MeleeTrace",
 			"Enabled": false,
 			"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/product/42b0bb860bcd4995b70d40f152a6e9b9"
+		},
+		{
+			"Name": "NiagaraFluids",
+			"Enabled": true
 		}
 	]
 }
